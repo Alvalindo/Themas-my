@@ -1,0 +1,371 @@
+{
+  "$schema": "https://zed.dev/schema/themes/v0.2.0.json",
+  "name": "Alvarino Temino - Obsidian Refined",
+  "author": "Geminai e o Pai",
+  "themes": [
+    {
+      "name": "Alvarino Temino - Obsidian Refined",
+      "appearance": "dark",
+      "style": {
+        // Fundo principal: mais claro e mais puxado para o preto
+        "background": "#14141Bee",
+        "background.appearance": "opaque",
+
+        // Bordas: ajustadas para combinar com o novo fundo
+        "border": "#25252A",
+        "border.disabled": "#25252A50",
+        "border.focused": "#25252A",
+        "border.selected": "#25252A",
+        "border.transparent": "#25252A00",
+        "border.variant": "#25252A50",
+
+        "conflict": "#FFD700",
+        "conflict.background": "#14141B", // Ajustado para o novo fundo
+        "conflict.border": "#FFD700",
+
+        "created": "#00CED1",
+        "created.background": "#14141B", // Ajustado para o novo fundo
+        "created.border": "#00CED1",
+
+        "deleted": "#FF0000",
+        "deleted.background": "#14141B", // Ajustado para o novo fundo
+        "deleted.border": "#FF0000",
+
+        "drop_target.background": "#5A2C8799",
+
+        // Fundo da linha ativa no editor: ajustado para o novo fundo
+        "editor.active_line.background": "#1F1A2A99",
+        "editor.active_line_number": "#E0E0E0aa",
+        "editor.active_wrap_guide": "#25252A", // Ajustado para a nova borda
+
+        // Fundo do editor: mais claro e mais puxado para o preto
+        "editor.background": "#101014",
+        "editor.document_highlight.bracket_background": "#E0E6F020",
+        "editor.document_highlight.read_background": "#E0E6F010",
+        "editor.document_highlight.write_background": null,
+        "editor.foreground": "#E0E6F0",
+
+        // Fundo do gutter: ajustado para o novo fundo do editor
+        "editor.gutter.background": "#101014",
+        "editor.highlighted_line.background": null,
+
+        // Guias de indentação: ajustadas para a nova borda
+        "editor.indent_guide": "#25252A75",
+        "editor.indent_guide_active": "#25252A",
+        "editor.invisible": null,
+        "editor.line_number": "#E0E6F050",
+        "editor.subheader.background": null,
+        "editor.wrap_guide": "#25252A", // Ajustado para a nova borda
+
+        "element.active": "#25252A75", // Ajustado para a nova borda
+        "element.background": "#25252A", // Ajustado para a nova borda
+        "element.disabled": "#25252A50", // Ajustado para a nova borda
+        "element.hover": "#25252A50", // Ajustado para a nova borda
+        "element.selected": "#25252A", // Ajustado para a nova borda
+
+        // Superfície elevada: ajustado para o novo fundo
+        "elevated_surface.background": "#14141B",
+
+        "error": "#FF0000",
+        "error.background": "#14141B", // Ajustado para o novo fundo
+        "error.border": "#FF0000",
+
+        "ghost_element.active": "#101014", // Ajustado para o novo fundo do editor
+        "ghost_element.background": null,
+        "ghost_element.disabled": null,
+        "ghost_element.hover": "#25252A", // Ajustado para a nova borda
+        "ghost_element.selected": "#101014", // Ajustado para o novo fundo do editor
+
+        "hidden": "#d8dee966",
+        "hidden.background": "#14141B", // Ajustado para o novo fundo
+        "hidden.border": "#d8dee966",
+
+        "hint": "#A0BBE0ff",
+        "hint.background": "#14141B", // Ajustado para o novo fundo
+        "hint.border": "#A0BBE0ff",
+
+        "icon": null,
+        "icon.accent": null,
+        "icon.disabled": null,
+        "icon.muted": null,
+        "icon.placeholder": null,
+
+        "ignored": "#d8dee966",
+        "ignored.background": "#14141B", // Ajustado para o novo fundo
+        "ignored.border": "#d8dee966",
+
+        "info": "#4682B4",
+        "info.background": "#14141B", // Ajustado para o novo fundo
+        "info.border": "#4682B4",
+
+        "link_text.hover": null,
+
+        "modified": "#FFC300",
+        "modified.background": "#14141B", // Ajustado para o novo fundo
+        "modified.border": "#FFC300",
+
+        "pane.focused_border": "#E0E6F025",
+        "pane_group.border": null,
+
+        "panel.background": "#14141B00", // Ajustado para o novo fundo
+        "panel.focused_border": "#E0E6F025",
+        "panel.indent_guide": null,
+        "panel.indent_guide_active": null,
+        "panel.indent_guide_hover": null,
+
+        "players": [
+          {
+            "cursor": "#E0E6F0aa",
+            "background": "#6f757fff",
+            "selection": "#6f757f3d"
+          },
+          {
+            "cursor": "#be5046ff",
+            "background": "#be5046ff",
+            "selection": "#be50463d"
+          },
+          {
+            "cursor": "#bf956aff",
+            "background": "#bf956aff",
+            "selection": "#bf956a3d"
+          },
+          {
+            "cursor": "#b477cfff",
+            "background": "#b477cfff",
+            "selection": "#b477cf3d"
+          },
+          {
+            "cursor": "#6eb4bfff",
+            "background": "#6eb4bfff",
+            "selection": "#6eb4bf3d"
+          },
+          {
+            "cursor": "#d07277ff",
+            "background": "#d07277ff",
+            "selection": "#d072773d"
+          },
+          {
+            "cursor": "#dec184ff",
+            "background": "#dec184ff",
+            "selection": "#dec1843d"
+          },
+          {
+            "cursor": "#a1c181ff",
+            "background": "#a1c181ff",
+            "selection": "#a1c1813d"
+          }
+        ],
+
+        "predictive": "#AFEEEE",
+        "predictive.background": "#14141B", // Ajustado para o novo fundo
+        "predictive.border": "#AFEEEE",
+
+        "renamed": "#FFC300",
+        "renamed.background": "#14141B", // Ajustado para o novo fundo
+        "renamed.border": "#FFC300",
+
+        // Scrollbar: ajustada para o novo fundo do editor e borda
+        "scrollbar.thumb.background": "#25252A99",
+        "scrollbar.thumb.border": "#25252A00",
+        "scrollbar.thumb.hover_background": "#25252Aaa",
+        "scrollbar.track.background": "#101014",
+        "scrollbar.track.border": "#25252A00",
+
+        "search.match_background": null,
+
+        // Status bar: ajustado para o novo fundo do editor
+        "status_bar.background": "#101014",
+
+        "success": "#00CED1",
+        "success.background": "#14141B", // Ajustado para o novo fundo
+        "success.border": "#00CED1",
+
+        // Superfície (geral): ajustado para o novo fundo do editor
+        "surface.background": "#101014",
+
+        // Seção de Sintaxe: Mantida inalterada
+        "syntax": {
+          "attribute": {
+            "color": "#FF3366",
+            "font_style": "italic"
+          },
+          "boolean": {
+            "color": "#FF3366",
+            "font_style": "italic"
+          },
+          "comment": {
+            "color": "#6B8E23",
+            "font_style": "italic"
+          },
+          "comment.doc": {
+            "color": "#6B8E23",
+            "font_style": "italic"
+          },
+          "constant": {
+            "color": "#BE2096",
+            "font_style": "italic"
+          },
+          "constructor": {
+            "color": "#DC143C"
+          },
+          "embedded": {
+            "color": "#AFEEEE"
+          },
+          "emphasis": {
+            "color": "#AFEEEE"
+          },
+          "emphasis.strong": {
+            "color": "#AFEEEE"
+          },
+          "enum": {
+            "color": "#AFEEEE"
+          },
+          "function": {
+            "color": "#8A2BE2",
+            "font_style": "oblique"
+          },
+          "hint": {
+            "color": "#A0BBE0"
+          },
+          "keyword": {
+            "color": "#BE2096"
+          },
+          "label": {
+            "color": "#AFEEEE"
+          },
+          "link_text": {
+            "color": "#4682B4"
+          },
+          "link_uri": {
+            "color": "#4682B4"
+          },
+          "number": {
+            "color": "#FFD700"
+          },
+          "operator": {
+            "color": "#B03060"
+          },
+          "predictive": {
+            "color": "#AFEEEE"
+          },
+          "preproc": {
+            "color": "#AFEEEE"
+          },
+          "primary": {
+            "color": "#AFEEEE"
+          },
+          "property": {
+            "color": "#FFC300"
+          },
+          "punctuation": {
+            "color": "#AA66BB"
+          },
+          "punctuation.bracket": {
+            "color": "#AA66BB"
+          },
+          "punctuation.delimiter": {
+            "color": "#AA66BB"
+          },
+          "punctuation.list_marker": {
+            "color": "#AA66BB"
+          },
+          "punctuation.special": {
+            "color": "#AA66BB"
+          },
+          "string": {
+            "color": "#48D1CC"
+          },
+          "string.escape": {
+            "color": "#FF3366"
+          },
+          "string.regex": {
+            "color": "#AFEEEE"
+          },
+          "string.special": {
+            "color": "#48D1CC"
+          },
+          "string.special.symbol": {
+            "color": "#48D1CC"
+          },
+          "tag": {
+            "color": "#DC143C"
+          },
+          "tag.doctype": {
+            "color": "#DC143C"
+          },
+          "text.literal": {
+            "color": "#48D1CC"
+          },
+          "title": {
+            "color": "#8A2BE2"
+          },
+          "type": {
+            "color": "#FFD700"
+          },
+          "variable": {
+            "color": "#D3D3D3"
+          },
+          "variable.special": {
+            "color": "#AFEEEE"
+          },
+          "variant": {
+            "color": "#8A2BE2"
+          }
+        },
+
+        // Tabs: ajustadas para os novos fundos
+        "tab.active_background": "#1A1028",
+        "tab.inactive_background": "#101014",
+        "tab_bar.background": "#101014",
+
+        // Terminal ANSI: Fundo ajustado
+        "terminal.ansi.black": "#3d4851",
+        "terminal.ansi.blue": "#4682B4",
+        "terminal.ansi.bright_black": "#4c566a",
+        "terminal.ansi.bright_blue": "#4682B4",
+        "terminal.ansi.bright_cyan": "#00CED1",
+        "terminal.ansi.bright_green": "#00CED1",
+        "terminal.ansi.bright_magenta": "#BE2096",
+        "terminal.ansi.bright_red": "#FF0000",
+        "terminal.ansi.bright_white": "#eceff4",
+        "terminal.ansi.bright_yellow": "#FFD700",
+        "terminal.ansi.cyan": "#00CED1",
+        "terminal.ansi.dim_black": null,
+        "terminal.ansi.dim_blue": null,
+        "terminal.ansi.dim_cyan": null,
+        "terminal.ansi.dim_green": null,
+        "terminal.ansi.dim_magenta": null,
+        "terminal.ansi.dim_red": null,
+        "terminal.ansi.dim_white": null,
+        "terminal.ansi.dim_yellow": null,
+        "terminal.ansi.green": "#00CED1",
+        "terminal.ansi.magenta": "#BE2096",
+        "terminal.ansi.red": "#FF0000",
+        "terminal.ansi.white": "#e5e9f0",
+        "terminal.ansi.yellow": "#FFD700",
+        "terminal.background": "#14141B00", // Ajustado para o novo fundo principal com opacidade
+        "terminal.bright_foreground": null,
+        "terminal.dim_foreground": null,
+        "terminal.foreground": null,
+
+        "text": "#E0E6F0",
+        "text.accent": "#E0E6F0",
+        "text.disabled": "#E0E6F050",
+        "text.muted": "#E0E6F085",
+        "text.placeholder": "#E0E6F050",
+
+        // Barra de título e ferramentas: ajustadas para o novo fundo do editor
+        "title_bar.background": "#101014",
+        "toolbar.background": "#101014",
+
+        "unreachable": "#FF0000",
+        "unreachable.background": "#14141B", // Ajustado para o novo fundo
+        "unreachable.border": "#FF0000",
+
+        "warning": "#FFC300",
+        "warning.background": "#14141B", // Ajustado para o novo fundo
+        "warning.border": "#FFC300"
+      }
+    }
+  ]
+}
